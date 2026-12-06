@@ -406,6 +406,7 @@
 - [SimpleToast](https://github.com/sanzaru/SimpleToast) - SimpleToast is a simple, lightweight and easy to use library to show toasts / pop-ups inside your iOS application in SwiftUI
 - [SwiftUI-Tooltip](https://github.com/quassum/SwiftUI-Tooltip) - Easy Tooltip for your SwiftUI Project
 - [MijickPopups](https://github.com/Mijick/Popups) - Popups, popovers, sheets, alerts, toasts, banners, (...) presentation made simple. Written with and for SwiftUI
+- [LucidBanner](https://github.com/marinofaggiana/LucidBanner) - Banners, toasts and progress HUDs written as SwiftUI views, presented above the whole app with queueing and live updates.
 
 ## Unit-testing
 [scroll to top](#readme) 
