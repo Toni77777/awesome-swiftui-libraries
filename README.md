@@ -79,6 +79,7 @@
 - [shiny](https://github.com/maustinstar/shiny) - Shiny uses your gyroscope to simulate lighting and motion effects on colors. Works on almost every SwiftUI View
 - [SwiftUIPathAnimations](https://github.com/adellibovi/SwiftUI-PathAnimations/blob/master/Package.swift) - Tools for SwiftUI that helps perform Path and Shape animations, such us morphing circle or shape transformations
 - [NavigationTransitions](https://github.com/davdroman/swiftui-navigation-transitions) - Pure SwiftUI Navigation animated transitions
+- [ShipSwift](https://github.com/signerlabs/ShipSwift) - SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+.
 
 ## Audio
 [scroll to top](#readme)
