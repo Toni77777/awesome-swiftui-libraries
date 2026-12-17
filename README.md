@@ -134,6 +134,7 @@
 - [BarChart](https://github.com/romanbaitaliuk/BarChart) - SwiftUI Bar Chart
 - [stock-charts](https://github.com/denniscm190/stock-charts) - SwiftUI stock charts for iOS
 - [LightChart](https://github.com/pichukov/LightChart) - SwiftUI charts
+- [Liveline Swift](https://github.com/ParthJadhav/liveline-swift) - Real-time charts for telemetry and prices with scrubbing, zoom and VoiceOver.
 - [DSFSparkline](https://github.com/dagronf/DSFSparkline) - A lightweight sparkline component for macOS, iOS and tvOS
 - [ChartView](https://github.com/AppPear/ChartView) - ChartView made in SwiftUI
 
