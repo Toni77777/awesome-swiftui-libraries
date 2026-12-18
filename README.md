@@ -79,8 +79,10 @@
 - [shiny](https://github.com/maustinstar/shiny) - Shiny uses your gyroscope to simulate lighting and motion effects on colors. Works on almost every SwiftUI View
 - [SwiftUIPathAnimations](https://github.com/adellibovi/SwiftUI-PathAnimations/blob/master/Package.swift) - Tools for SwiftUI that helps perform Path and Shape animations, such us morphing circle or shape transformations
 - [NavigationTransitions](https://github.com/davdroman/swiftui-navigation-transitions) - Pure SwiftUI Navigation animated transitions
+- [LiquidPhotos](https://github.com/haplollc/LiquidPhotos) - Photos that flow into each other for SwiftUI: every pixel travels to its place in the next photo, same-scene photos align into a camera glide, one Metal pass at up to 120 Hz.
 - [SiriGlass](https://github.com/haplollc/SiriGlass) - Liquid Glass that pours out of the Dynamic Island and lights up with your voice, in one modifier.
 - [KoiPond](https://github.com/haplollc/KoiPond) - A living koi pond for SwiftUI: koi glide over any view, lily pads drift on top, and a Metal shader ripples and refracts it all. Tap to feed, drag to stir.
+
 
 ## Audio
 [scroll to top](#readme)
