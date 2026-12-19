@@ -84,6 +84,7 @@
 - [LiquidPhotos](https://github.com/haplollc/LiquidPhotos) - Photos that flow into each other for SwiftUI: every pixel travels to its place in the next photo, same-scene photos align into a camera glide, one Metal pass at up to 120 Hz.
 - [SiriGlass](https://github.com/haplollc/SiriGlass) - Liquid Glass that pours out of the Dynamic Island and lights up with your voice, in one modifier.
 - [KoiPond](https://github.com/haplollc/KoiPond) - A living koi pond for SwiftUI: koi glide over any view, lily pads drift on top, and a Metal shader ripples and refracts it all. Tap to feed, drag to stir.
+- [Stringers](https://github.com/komako-workshop/stringers) - Open-source AI Skill & library for indie SwiftUI/iOS builders with 100 on-device 60fps SwiftUI animations (copy-paste source), 300+ curated UI design systems (`DESIGN.md`), and a 26-rule offline App Store rejection preflight scanner.
 
 ## Audio
 [scroll to top](#readme)
