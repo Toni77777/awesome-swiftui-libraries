@@ -427,6 +427,7 @@
 [scroll to top](#readme) 
 - [VideoPlayer](https://github.com/wxxsw/VideoPlayer) - A video player for SwiftUI, support for caching, preload and custom control view
 - [YouTubePlayerKit](https://github.com/SvenTiigi/YouTubePlayerKit) - A Swift Package to easily play YouTube videos
+- [SwiftUIBackgroundVideo](https://github.com/ivan-magda/swiftui-background-video) - A SwiftUI view that loops a video behind your content without a gap
 
 ## Whats-New
 [scroll to top](#readme)
