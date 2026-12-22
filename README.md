@@ -79,6 +79,7 @@
 - [shiny](https://github.com/maustinstar/shiny) - Shiny uses your gyroscope to simulate lighting and motion effects on colors. Works on almost every SwiftUI View
 - [SwiftUIPathAnimations](https://github.com/adellibovi/SwiftUI-PathAnimations/blob/master/Package.swift) - Tools for SwiftUI that helps perform Path and Shape animations, such us morphing circle or shape transformations
 - [NavigationTransitions](https://github.com/davdroman/swiftui-navigation-transitions) - Pure SwiftUI Navigation animated transitions
+- [Pow](https://github.com/emergetools/Pow) - Delightful SwiftUI transitions and effects
 - [ShipSwift](https://github.com/signerlabs/ShipSwift) - SwiftUI animations, Metal shader backgrounds, charts and UI components from shipped apps. iOS 18+.
 - [ExodeUI](https://github.com/exodeUI/exode-swift) - SwiftUI runtime for the ExodeUI physics-driven animation engine, interactive mascots, and state-driven animated icons
 - [LiquidPhotos](https://github.com/haplollc/LiquidPhotos) - Photos that flow into each other for SwiftUI: every pixel travels to its place in the next photo, same-scene photos align into a camera glide, one Metal pass at up to 120 Hz.
@@ -104,7 +105,6 @@
 - [CUIExpandableButton](https://github.com/robhasacamera/CUIExpandableButton) - A SwiftUI button that expands to show more content
 - [FloatingButton](https://github.com/exyte/FloatingButton) - Easily customizable floating button menu created with SwiftUI
 - [LoadingButton](https://github.com/changemin/LoadingButton) - Loading Animation Button for SwiftUI
-- [Pow](https://github.com/emergetools/Pow) - Delightful SwiftUI transitions and effects
 
 ## Calendar
 [scroll to top](#readme)
