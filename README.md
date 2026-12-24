@@ -256,6 +256,7 @@
 ## Messaging
 [scroll to top](#readme)
 - [swiftui-messaging-ui](https://github.com/FluidGroup/swiftui-messaging-ui) - A SwiftUI chat UI component with stable prepending for loading older messages without scroll jumps.
+- [VoiceComposer](https://github.com/ivan-magda/swift-voice-composer) - A message composer with voice input. Dictate a message and let on-device AI proofread it before you send it.
 
 ## Menu
 [scroll to top](#readme)
