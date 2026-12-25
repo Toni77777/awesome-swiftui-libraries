@@ -249,7 +249,7 @@
 ## Map
 [scroll to top](#readme)
 - [InteractiveMap](https://github.com/grandsir/InteractiveMap) - A Library to draw interactive maps and SVGs in SwiftUI
-- [DotGlobe](https://github.com/inventhq/dot-globe) - A Library to that draws a dotted earth map to a globe and allows you to interract with it
+- [DotGlobe](https://github.com/inventhq/dot-globe) - A Library to that draws a dotted earth map to a globe and allows you to interact with it
 - [ImmersiveMap](https://github.com/artembobkin/ImmersiveMap) - A native Swift + Metal vector-tile map engine for SwiftUI with a 3D globe, starfield and labels
 - [ClayGlobe](https://github.com/haplollc/ClayGlobe) - A claymorphic 3D globe that plants a waving flag on every country you visit.
 
