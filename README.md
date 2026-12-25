@@ -178,6 +178,7 @@
 [scroll to top](#readme)
 - [LocalConsole](https://github.com/duraidabdul/LocalConsole) - In-app console and debug tools for iOS developers
 - [EnvironmentOverrides](https://github.com/nalexn/EnvironmentOverrides) - QA assistant for a SwiftUI app: change the color scheme, accessibility settings, and localization on the fly!
+- [Forge](https://github.com/haplollc/Forge) - A floating SwiftUI overlay debugger for local LLMs. Every token, sampler, grammar mask, and tool call, live.
 
 ## Extensions
 [scroll to top](#readme) 
@@ -185,6 +186,7 @@
 - [ViewCondition](https://github.com/tokijh/ViewCondition) - Super sweet syntactic sugar for SwiftUI.View initializers.
 - [MijickTimer](https://github.com/Mijick/Timer) - Modern API for Timer
 - [SwiftSafeUI](https://github.com/BaherTamer/SwiftSafeUI) - Encapsulates your SwiftUI deprecation handling logic.
+- [Apparition](https://github.com/haplollc/Apparition) - One SwiftUI modifier that gives any view AI superpowers. .aiAware() and you're done.
 
 ## Feedback
 [scroll to top](#readme)
@@ -223,6 +225,7 @@
 - [CachedAsyncImage](https://github.com/lorenzofiamingo/SwiftUI-CachedAsyncImage) - 🗃️ The simplest way to add cache to your AsyncImage.
 - [swiftui-image-viewer](https://github.com/Jake-Short/swiftui-image-viewer) - Image viewer built in SwiftUI for both local and remote images
 - [CropImage](https://github.com/laosb/CropImage) - A pure SwiftUI view where user can move and resize an image to a pre-defined size.
+- [Mirage](https://github.com/haplollc/Mirage) - On-device diffusion image generation for iOS, macOS and visionOS, behind a tight Swift API. Supports SD, SDXL, SD3, Flux, Chroma, Qwen-Image and more.
 
 ## List
 [scroll to top](#readme) 
@@ -246,6 +249,7 @@
 - [MarkdownUI](https://github.com/gonzalezreal/MarkdownUI) - Render Markdown text in SwiftUI
 - [MDText](https://github.com/Lambdo-Labs/MDText) - s a markdown render library built in and for SwiftUI
 - [SwiftDown](https://github.com/qeude/SwiftDown) - A themable markdown editor component for your SwiftUI apps.
+- [Markdown](https://github.com/haplollc/Markdown) - A native SwiftUI Markdown rendering engine for Apple platforms.
 
 ## Map
 [scroll to top](#readme)
@@ -308,6 +312,7 @@
 - [FigmaPreviewSwiftUI](https://github.com/eDeniska/figma-preview-swiftui) - Figma component preview for your SwiftUI views
 - [ZeplinPreviewSwiftUI](https://github.com/eDeniska/figma-preview-swiftui) - Zeplin component preview for your SwiftUI views
 - [Gala](https://github.com/finestructure/Gala) - Create SwiftUI preview variants for macOS, iOS, tvOS, and watchOS with ease
+- [Kiln](https://github.com/haplollc/Kiln) - Live Swift and SwiftUI interpreter you can embed in any iOS or macOS app. Parses, evaluates, and renders Swift source at runtime, no compile step.
 
 ## QRCode
 [scroll to top](#readme)
