@@ -1,6 +1,15 @@
 # Awesome SwiftUI Libraries :rocket: :rocket: :rocket:
 
-**[Browse the catalog website →](https://toni77777.github.io/swiftui-libraries/)**
+**[Browse the visual version of this list →](https://toni77777.github.io/swiftui-libraries/)**
+
+The same libraries as below, shown as a website with previews, search, filters and GitHub stars. Updated daily from this README.
+
+<a href="https://toni77777.github.io/swiftui-libraries/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Toni77777/swiftui-libraries/main/docs/screenshot-dark.png">
+    <img src="https://raw.githubusercontent.com/Toni77777/swiftui-libraries/main/docs/screenshot-light.png" alt="The home page of the website: a search field, category chips and filters by state, platform and minimum iOS">
+  </picture>
+</a>
 
 ## Do you know a cool SwiftUI library? Welcome to contribute!
 
