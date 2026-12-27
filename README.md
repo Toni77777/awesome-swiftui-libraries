@@ -367,6 +367,7 @@
 - [Sliders SwiftUI](https://github.com/kieranb662/Sliders-SwiftUI) - Collection of unique fully customizable SwiftUI sliders, joysticks, trackpads and more
 - [SwiftUI Value Slider](https://github.com/sanhee16/SwiftUIValueSlider) - SwiftUI Sliders with current value of thumb
 - [Scrubbers](https://github.com/haplollc/Scrubbers) - Twelve sliders you'll want to touch: Liquid Glass, jelly, elastic, fluid, squiggle, thermostat, swing, mood and more.
+- [SelkieSliders](https://github.com/Yvsleyen00941/SelkieSliders) - A volume slider drawn as a rising tide and a brightness slider drawn as a climbing sun
 
 ## Speech
 [scroll to top](#readme)
